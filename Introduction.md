@@ -1,7 +1,0 @@
-# Author: Pravat Bhusal (Class of 2018)
-- This is a wiki-page highlighting everything you will need to program the robot
-  - Please note that this wiki-page does NOT support any easyC or simulink documentation, only robotC
-## Why is robotC better than easyC and simulink?
-- robotC is very flexible 😄 : it allows the programmer to type the code and make any specific edits
-- easyC is, sadly, a drag-and-drop language 😦 : if there are any complex programs you wish to code, then it won't be easy
-- simulink is, horrifically, not a real programming language 😦 : it only incorporates picture-based tasks that aren't even flexible whatsoever
