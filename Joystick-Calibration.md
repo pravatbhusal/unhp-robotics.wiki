@@ -1,5 +1,5 @@
 Always calibrate your joystick the moment you receive the Returnable kit.
-We forgot to calibrate when we received the kit, and our motors were spinning uncontrollably for a week.
+We forgot to calibrate when we received the kit in 2016, and our motors were spinning uncontrollably for a week.
 Here are the steps to calibrate your joystick:
 - Turn off and disconnect the VEX Microcontroller from the VEX Joystick
 - Turn on the VEX Joystick
