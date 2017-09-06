@@ -1,1 +1,1 @@
-# North Hills Preparatory Robotics Wiki - Author: Pravat Bhusal (Class of 2018)
+# Author: Pravat Bhusal (Class of 2018)
