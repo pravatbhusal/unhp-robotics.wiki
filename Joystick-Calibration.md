@@ -8,7 +8,7 @@ Always calibrate your joystick the moment you receive the Returnable kit!
 4. Once the joystick lights start flashing, release the channel 6 UP Button and config Button
 5. You only have 10 seconds: Now roll your left and right joystick sticks around and around until the joystick light is full 
    green with no flashes, then hold the Channel 8 UP button for 5 seconds then let go
-6. You are finished calibrating, now test the robot and see if it works!
+6. You are finished calibrating!
 
 **You can also read this guide if the steps were confusing:**  
 https://content.vexrobotics.com/docs/VEXnet_Joystick_Calibration_20140902.pdf
