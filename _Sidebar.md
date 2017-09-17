@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Shadowsych/unhp-robotics/wiki)
 
 **Returnable Kit**
-1. 
+  1. 
 
 **Installing RobotC**
 
