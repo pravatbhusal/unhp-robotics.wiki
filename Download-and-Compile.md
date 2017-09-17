@@ -1,4 +1,4 @@
-###Here are the steps to download and compile the RobotC program into your Robot:
+### Here are the steps to download and compile the RobotC program into your Robot:
 1. Turn on the VEX Microcontroller
 2. Click the "Robot" tab in RobotC, then go to VEX Cortex Communication Mode, and make sure it's set to "VEXnet or USB."
 3. Using the orange cord in your returnable kit, connect the Vex Microcontroller to the computer
