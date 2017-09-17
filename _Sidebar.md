@@ -9,4 +9,4 @@
 
 **Wiring The Robot**
 
-**Testing and Debugging Tips**
+**Testing and Debugging**
