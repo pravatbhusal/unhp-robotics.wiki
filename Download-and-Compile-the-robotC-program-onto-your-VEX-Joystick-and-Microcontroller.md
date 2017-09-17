@@ -6,4 +6,4 @@
 6. While the Vex microcontroller is still connected to the computer, turn the microcontroller off, wait 10 seconds, then turn it back on, then disconnect the microcontroller from the computer
 7. Now plug in the wireless USB drives to the Vex Joystick & Vex Microcontroller
 8.Turn the Vex Joystick on
-9. Finished, now test the program and see if it works
+9. Finished, now test the program and see if it works.
