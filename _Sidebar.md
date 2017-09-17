@@ -1,1 +1,1 @@
-**Returnable Kit Setup:**
+**Returnable Kit Setup**
