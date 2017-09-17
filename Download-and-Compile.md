@@ -1,3 +1,4 @@
+**Here are the steps to download and compile the RobotC program into your VEX Microcontroller and VEX Joystick**
 1. Turn the Vex Microcontroller on
 2. Click the "Robot" tab in RobotC, then go to VEX Cortex Communication Mode, and make sure it's set to "VEXnet or USB."
 3. Using the orange cord in your returnable kit, connect the Vex Microcontroller to the computer
