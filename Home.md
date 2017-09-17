@@ -5,4 +5,4 @@
 ## Why is robotC better than easyC and simulink?
 - robotC is very flexible 😄 : it allows the programmer to type the code and make any specific edits
 - easyC is, sadly, a drag-and-drop language 😦 : if there are any complex programs you wish to code, then it won't be easy
-- simulink is, horrifically, not a real programming language 😦 : it only incorporates picture-based tasks that aren't flexible whatsoever
+- simulink is, horrifically, not a real programming language 😦 : it only incorporates picture based tasks that aren't flexible whatsoever
