@@ -2,3 +2,11 @@
 
 **Returnable Kit**
   *  Step 1
+
+**Installing RobotC**
+
+**Programming in RobotC**
+
+**Wiring The Robot**
+
+**Testing and Debugging Tips**
