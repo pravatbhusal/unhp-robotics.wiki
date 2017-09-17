@@ -7,8 +7,7 @@
 1.
 
 **Programming in RobotC**  
-1.
-5. [Download and Compile](https://github.com/Shadowsych/unhp-robotics/wiki/Download-and-Compile-the-robotC-program-onto-your-VEX-Joystick-and-Microcontroller)
+1. [Download and Compile](https://github.com/Shadowsych/unhp-robotics/wiki/Download-and-Compile-the-robotC-program-onto-your-VEX-Joystick-and-Microcontroller)
 
 **Wiring The Robot**  
 1.
