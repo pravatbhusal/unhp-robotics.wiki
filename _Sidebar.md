@@ -3,10 +3,11 @@
 **Returnable Kit**  
 1. 
 
-**Installing RobotC**
-
-**Programming in RobotC**
-
-**Wiring The Robot**
-
-**Testing and Debugging**
+**Installing RobotC**  
+1.
+**Programming in RobotC**  
+1.
+**Wiring The Robot**  
+1.
+**Testing and Debugging**  
+1.
