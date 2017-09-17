@@ -1,1 +1,0 @@
-Once you get your returnable kit.
