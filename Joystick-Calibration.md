@@ -1,8 +1,8 @@
 Always calibrate your joystick the moment you receive the Returnable kit!  
 
 ### Here are the steps to calibrate your joystick:
-* If your VEXnet wireless USB is a black color, then connect your wireless USBs to the VEX Microcontroller and Joystick
-* If your VEXnet wireless USB is a white color, then turn off the VEX Microcontroller
+* If your VEXnet wireless USBs are black colored, then connect your wireless USBs to the VEX Microcontroller and Joystick
+* If your VEXnet wireless USBs are white colored, then turn off the VEX Microcontroller
 1. Hold down the channel 6 UP Button on the VEX Joystick
 2. While holding the channel 6 UP Button, hold down the little config button in the middle of your VEX Joystick (you'll need 
    a paperclip or toothpick to click the small config button)
