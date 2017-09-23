@@ -4,3 +4,5 @@
 3. Once you open the link, open the "Returnables_Checklist.pdf" to see the checklist of items and the "Return_Kit_Components_Photos.pdf" to see the photos of the items
 4. Make sure that everything in your returnable kit is given to you based on the checklist
 5. If an item is missing, then talk to a B.E.S.T. robotics sponsor at kick-off or demo-day about the issue.
+
+**Note: This wiki will refer to the kit items occasionally, so make sure to use the checklist as a reference when reading this wiki.**
