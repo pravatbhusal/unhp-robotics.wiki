@@ -1,4 +1,4 @@
-**The absolute moment you receive your returnable kit you must check if every item necessary is within the kit.**
+**The absolute moment you receive your returnable kit you must check if every item in the checklist is within the kit.**
 1. The B.E.S.T. robotics sponsors should give you a checklist of returnable kit items that must be in your kit, if not then follow steps 2 and 3.
 2. Go to this website: http://www.bestinc.org/b_game_rules.php and open the "Returnable Kit Checklist" link
 3. Once you open the link, open the "Returnables_Checklist.pdf" to see the checklist of items and the "Return_Kit_Components_Photos.pdf" to note the photos of the items
