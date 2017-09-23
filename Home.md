@@ -1,5 +1,5 @@
 # Author: Pravat Bhusal (Class of 2018)
-- This is a wiki-page highlighting everything you will need to program the robot
+- This is a wiki-page highlighting everything you will need to program and wire the robot
   - Please note that this wiki-page ONLY supports robotC documentation 
   - If you're having an issue, please post your issue on: https://github.com/Shadowsych/unhp-robotics/issues
 ## Why is robotC better than easyC and simulink?
