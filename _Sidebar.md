@@ -7,7 +7,7 @@
 1. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)
 
 **Programming in RobotC**  
-1. [Download and Compile](https://github.com/Shadowsych/unhp-robotics/wiki/Download-and-Compile)
+1. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)
 
 **Wiring The Robot**  
 1. Work in Progress
