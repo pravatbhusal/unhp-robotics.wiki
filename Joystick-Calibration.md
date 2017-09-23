@@ -1,4 +1,4 @@
-Always calibrate your joystick the moment you receive the Returnable kit!  
+**Always calibrate your joystick before you begin any programming!** 
 
 **Here are the steps to calibrate your joystick:**  
 * If both your VEXnet wireless USBs are black colored, then connect one wireless USB to the VEX Microcontroller and the other wireless USB to the VEX Joystick
