@@ -1,8 +1,8 @@
 **Always calibrate your joystick before you begin any programming!** 
 
 **Here are the steps to calibrate your joystick:**  
-* If both your VEXnet wireless USBs are black colored, then connect one wireless USB to the VEX Microcontroller and the other wireless USB to the VEX Joystick
-* If both your VEXnet wireless USBs are white colored, then turn off the VEX Microcontroller
+* If both your VEXnet wireless USBs are black colored, then connect one wireless USB to the VEX Cortex and the other wireless USB to the VEX Joystick
+* If both your VEXnet wireless USBs are white colored, then turn off the VEX Cortex
 
 1. Turn on the VEX Joystick
 2. Hold down the channel 6 UP Button on the VEX Joystick
