@@ -5,6 +5,7 @@
 
 **Setting-up RobotC**  
 1. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)
+2. [Updating Firmware]
 
 **Programming in RobotC**  
 1. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)
