@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Shadowsych/unhp-robotics/wiki)
 
 **Kick-off Day** 
-1. [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session%3F)
+1. [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session)
 2. [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)
 3. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)
 
