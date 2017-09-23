@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Shadowsych/unhp-robotics/wiki)
 
 **Returnable Kit** 
-1. [Check Materials] 
+1. [Check Materials](https://github.com/Shadowsych/unhp-robotics/wiki/Check-Materials)
 2. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)
 
 **Setting-up RobotC**  
