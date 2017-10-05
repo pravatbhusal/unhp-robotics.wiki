@@ -14,3 +14,8 @@ _Once you learn basic programming in RobotC, it's time to begin programming your
 3. Create a new file in RobotC, name it whatever you want
 4. Once the file is created, you will have a blank file which you can type your RobotC code into
 5. Now start programming!
+
+**Basic programming terms and code:**
+In your returnable kit, you should have 4 motors and 4 servos.
+- A motor is a machine that runs on power from 127 (clockwise 127 RPM) and -127 (counter-clockwise 127 RPM)
+- A servo is a machine that runs on positioning from 0 to 360 degrees
