@@ -1,4 +1,4 @@
-**You're not finished!**  
+**You're Not Finished!**  
 Remember, as a programmer, you're dependent on the robot's design. If the engineering department decides to change the design of the robot, then you must also change the program of the robot. Therefore, you're never finished programming until the end of the game-day!
 
 **Issues**  
@@ -12,5 +12,5 @@ A GitHub "pull request" allows you to update the GitHub repository by adding in 
 **College Applications & Resume**  
 Robotics is a great activity to help build your college applications, especially for computer science. I highly recommend you to stay in robotics until you graduate.
 
-**Passing this GitHub repository to the next generations**  
+**Passing This GitHub Repository To The Next Generations**  
 I created this repository so that future generations of robotics could study it. As a favor, I hope you can pass this repository onto the next generations and help contribute to it by asking questions on the "Issues" tab or adding any "Pull Requests."
