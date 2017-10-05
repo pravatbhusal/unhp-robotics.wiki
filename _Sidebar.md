@@ -7,24 +7,24 @@
 </ol>
 
 **Setting-up RobotC**  
-<ol type="1">
+<ol type="3">
 3. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)  
 4. [Updating Firmware](https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware)  
 </o>
 
 **Programming in RobotC**
-<ol type="1">  
+<ol type="5">  
 5. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)  
 6. [Programming](https://github.com/Shadowsych/unhp-robotics/wiki/Programming)  
 7. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)  
 </o>
 
-<ol type="1">
+<ol type="8">
 **Wiring The Robot**  
 8. Work in Progress  
 </o>
 
-<ol type="1">
+<ol type="9">
 **Testing and Debugging**  
 9. Work in Progress
 </o>
