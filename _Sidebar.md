@@ -24,7 +24,7 @@
 <li><a href="">Work in Progress</a></li> 
 </ol>
 
-**Final Notes**  
+**Conclusion**  
 <ol type="1" start="9">
-<li><a href="">Work in Progress</a></li>
+<li><a href="">Final Notes</a></li>
 </ol>
