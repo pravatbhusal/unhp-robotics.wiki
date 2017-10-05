@@ -1,4 +1,4 @@
-**Programming in RobotC is not difficult if you understand basic programming syntax. However, if you have absolutely no experience in programming, then it'll be difficult -as a beginner- to code the robot. Hopefully you have a senior or junior in your programming department that has relative experience working with RobotC in the past. If not, then follow these steps to learn how to program in RobotC.**
+_Programming in RobotC is not difficult if you understand basic programming syntax. However, if you have absolutely no experience in programming, then it'll be difficult -as a beginner- to code the robot. Hopefully you have a senior or junior in your programming department that has relative experience working with RobotC in the past. If not, then follow these steps to learn how to program in RobotC._
 
 **Here are the steps to learn programming in RobotC:**
 1. Use this resource to the learn basic syntax and functions of RobotC: http://www.robotc.net/tutor/Cortex/cortexunits.php?platform=Cortex
