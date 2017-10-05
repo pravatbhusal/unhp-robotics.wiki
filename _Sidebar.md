@@ -18,3 +18,7 @@
 
 **Testing and Debugging**  
 9. Work in Progress
+
+**Kick-off Day** 
+1. [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session)
+2. [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)
