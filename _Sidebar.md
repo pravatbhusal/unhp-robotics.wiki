@@ -24,7 +24,7 @@
 <li><a href="">Work in Progress</a></li> 
 </ol>
 
-**Testing and Debugging**  
+**Final Notes**  
 <ol type="1" start="9">
 <li><a href="">Work in Progress</a></li>
 </ol>
