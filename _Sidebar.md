@@ -5,8 +5,8 @@
 2. [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)
 
 **Setting-up RobotC**  
-3. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)
-4. [Updating Firmware](https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware)
+3. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)  
+4. [Updating Firmware](https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware)  
 
 **Programming in RobotC**  
 5. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)  
