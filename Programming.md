@@ -9,4 +9,8 @@ _Programming in RobotC is not difficult if you understand basic programming synt
 _Once you learn basic programming in RobotC, it's time to begin programming your robot._
 
 **Here are the steps to program the robot:**  
-1. 
+1. Open "RobotC.exe"
+2. Click the "File" tab in the top left of RobotC, then click "New"
+3. Create a new file in RobotC, name it whatever you want
+4. Once the file is created, you will have a blank file which you can type your RobotC code into
+5. Now start programming!
