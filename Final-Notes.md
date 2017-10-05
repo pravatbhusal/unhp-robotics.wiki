@@ -10,7 +10,7 @@ A GitHub "pull request" allows you to update the GitHub repository by adding in 
 - https://github.com/Shadowsych/steamhackathon.org/pulls Click "New pull request" and add your pull request
 
 **College Applications & Resume**  
-Robotics is a great activity to help build your college applications, especially for computer science. I highly recommend you to stay in robotics until you graduate to keep the club running.
+Robotics is a great activity to help build your college applications, especially for computer science. I highly recommend you to stay in robotics until you graduate.
 
 **Passing this GitHub repository to the next generations**  
 I created this repository so that future generations of robotics could study it. As a favor, I hope you can pass this repository onto the next generations and help contribute to it by asking questions on the "Issues" tab or adding any "Pull Requests."
