@@ -13,18 +13,18 @@
 </o>
 
 **Programming in RobotC**
-<ol type="5">  
-5. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)  
-6. [Programming](https://github.com/Shadowsych/unhp-robotics/wiki/Programming)  
-7. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)  
+<ol type="1" start="5">  
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration">Joystick Calibration</a></li>
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Programming">Programming</a></li>
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download">Compile and Download</a></li>
 </o>
 
-<ol type="8">
+<ol type="1" start="8">
 **Wiring The Robot**  
-8. Work in Progress  
+<li><a href="">Work in Progress</a></li> 
 </o>
 
-<ol type="9">
+<ol type="1" start="9">
 **Testing and Debugging**  
-9. Work in Progress
+<li><a href="">Work in Progress</a></li>
 </o>
