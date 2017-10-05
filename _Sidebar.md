@@ -19,12 +19,12 @@
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download">Compile and Download</a></li>
 </ol>
 
-<ol type="1" start="8">
-**Wiring The Robot**  
+**Wiring The Robot** 
+<ol type="1" start="8"> 
 <li><a href="">Work in Progress</a></li> 
 </ol>
 
-<ol type="1" start="9">
 **Testing and Debugging**  
+<ol type="1" start="9">
 <li><a href="">Work in Progress</a></li>
 </ol>
