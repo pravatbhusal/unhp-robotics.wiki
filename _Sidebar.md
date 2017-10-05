@@ -7,7 +7,7 @@
 </ol>
 
 **Setting-up RobotC**  
-<ol type="3">
+<ol type="1" start="3">
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC">Download and Install</a></li>
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware">Updating Firmware</a></li>
 </o>
