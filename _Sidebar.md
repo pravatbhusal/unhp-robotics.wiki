@@ -4,7 +4,7 @@
 1. [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session)
 2. [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)
 
-**Setting-up RobotC*  
+**Setting-up RobotC**  
 3. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)
 4. [Updating Firmware](https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware)
 
