@@ -8,6 +8,6 @@
 - Start at the "Kick-off Day" section then finish up to the "Testing and Debugging" section
   - Read and follow the instructions of each link in order from 1 to the end!
 ## Why is robotC better than easyC and simulink?
-- robotC is very flexible 😄 : it allows the programmer to type the code and make any specific edits
-- easyC is, sadly, a drag-and-drop language 😦 : if there are any complex programs you wish to code, then it won't be easy
-- simulink is, horrifically, not a real programming language 😦 : it only incorporates picture based tasks that aren't flexible whatsoever
+- robotC is very flexible: it allows the programmer to type the code and make any specific edits
+- easyC is, sadly, a drag-and-drop language: if there are any complex programs you wish to code, then it won't be easy
+- simulink is, horrifically, not a real programming language: it only incorporates picture based tasks that aren't flexible whatsoever
