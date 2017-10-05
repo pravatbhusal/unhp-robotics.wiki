@@ -1,2 +1,2 @@
-__Every kick-off day B.E.S.T. Robotics holds training sessions for the programming department.__  
+_Every kick-off day B.E.S.T. Robotics holds training sessions for the programming department._  
 I recommend nobody to attend this training session. This is because the training session only teaches easyC, a terrible programming language.
