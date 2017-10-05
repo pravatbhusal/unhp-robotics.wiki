@@ -1,10 +1,10 @@
 ### [Home](https://github.com/Shadowsych/unhp-robotics/wiki)
 
 **Kick-off Day** 
-<ul>
+<ol type="1">
 <li> [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session)</li>
 <li> [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)</li>
-</ul>
+</ol>
 
 **Setting-up RobotC**  
 3. [Download and Install RobotC](https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC)  
