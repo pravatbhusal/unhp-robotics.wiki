@@ -10,7 +10,8 @@
 
 **Programming in RobotC**  
 1. [Joystick Calibration](https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration)
-2. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)
+2. [Programming](https://github.com/Shadowsych/unhp-robotics/wiki/Programming)
+3. [Compile and Download](https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download)
 
 **Wiring The Robot**  
 1. Work in Progress
