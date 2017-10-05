@@ -17,5 +17,6 @@ _Once you learn basic programming in RobotC, it's time to begin programming your
 
 **Basic programming terms and code:**
 In your returnable kit, you should have 4 motors and 4 servos.
-- A motor is a machine that runs on power from 127 (clockwise 127 RPM) and -127 (counter-clockwise 127 RPM)
-- A servo is a machine that runs on positioning from 0 to 360 degrees
+- A motor is a machine that runs on power from 127 (clockwise 127 RPM) and -127 (counter-clockwise 127 RPM)  
+- A servo is a machine that runs on positioning from 0 to 360 degrees  
+Your job as a programmer is to control the motors and servos based on the design of your robot.
