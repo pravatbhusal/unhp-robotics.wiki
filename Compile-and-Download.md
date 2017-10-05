@@ -9,4 +9,4 @@
 8. While the Vex Cortex is still connected to the computer, turn the Cortex off, wait 10 seconds, then turn it back on, then disconnect the Cortex from the computer
 9. Now plug in the wireless USBs to the Vex Joystick & Vex Cortex
 10. Turn on the VEX Joystick
-11. Finished, now test the program!
+11. Finished, now test the robot!
