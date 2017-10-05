@@ -6,7 +6,7 @@ _Programming in RobotC is not difficult if you understand basic programming synt
 - 2016: https://github.com/Shadowsych/unhp-robotics/blob/master/2016/robotC2016.c
 - 2017: https://github.com/Shadowsych/unhp-robotics/blob/master/2017/robotC2017.c
 
-_Once you learn basic programming in RobotC, it's time to begin coding your robot._
+_Once you learn basic programming in RobotC, it's time to begin programming your robot._
 
-**Here are the steps to program the robot:**
+**Here are the steps to program the robot:**  
 1. 
