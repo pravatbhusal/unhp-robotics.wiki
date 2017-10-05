@@ -1,4 +1,4 @@
-**You must update your VEX Cortex firmware before programming the robot.** 
+_You must update your VEX Cortex firmware before programming the robot._ 
 
 **Here are the steps to updating your VEX Cortex Firmware:**
 1. Open "RobotC.exe"
