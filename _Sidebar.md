@@ -13,7 +13,7 @@
 </o>
 
 **Programming in RobotC**
-<ol type="1" start="5">  
+<ol type="1" start="5">
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Joystick-Calibration">Joystick Calibration</a></li>
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Programming">Programming</a></li>
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Compile-and-Download">Compile and Download</a></li>
