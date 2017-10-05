@@ -13,5 +13,5 @@ _Always calibrate your joystick before you begin any programming!_
    full green with no flashes, then hold the Channel 8 UP button for 5 seconds then let go
 6. You are finished calibrating!
 
-**You can also read this guide if the steps were confusing:**  
+_You can also read this guide if the steps were confusing:_  
 https://content.vexrobotics.com/docs/VEXnet_Joystick_Calibration_20140902.pdf
