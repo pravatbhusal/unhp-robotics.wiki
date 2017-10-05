@@ -2,7 +2,7 @@ _Programming in RobotC is not difficult if you understand basic programming synt
 
 **Here are the steps to learn programming in RobotC:**
 1. Use this resource to the learn basic syntax and functions of RobotC: http://www.robotc.net/tutor/Cortex/cortexunits.php?platform=Cortex
-2. Study the comments on the UNHP 2016 and 2017 RobotC programs that are provided within this GitHub
+2. Study the comments and code on the UNHP 2016 and 2017 RobotC programs that are provided within this GitHub
 - 2016: https://github.com/Shadowsych/unhp-robotics/blob/master/2016/robotC2016.c
 - 2017: https://github.com/Shadowsych/unhp-robotics/blob/master/2017/robotC2017.c
 
