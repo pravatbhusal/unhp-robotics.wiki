@@ -2,7 +2,7 @@
 
 **Kick-off Day** 
 <ol type="1">
-<li> [Training Session?](https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session)</li>
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Kick-Off-Day-Programming-Training-Session">Training Session?</a></li>
 <li> [Returnable Kit Checklist](https://github.com/Shadowsych/unhp-robotics/wiki/Returnable-Kit-Checklist)</li>
 </ol>
 
