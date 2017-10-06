@@ -1,4 +1,4 @@
-**Here are the steps to download and compile the RobotC program into your Robot:**
+**Here are the steps to compile and download the RobotC program into your Robot:**
 1. Open "RobotC.exe"
 2. Turn on the VEX Cortex
 3. Click the "Robot" tab in RobotC, then click "VEX Cortex Communication Mode", and make sure it's set to "VEXnet or USB."
