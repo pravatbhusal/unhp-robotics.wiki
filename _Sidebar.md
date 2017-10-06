@@ -9,7 +9,7 @@
 **Setting-up RobotC**  
 <ol type="1" start="3">
 <li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Downloading-and-Installing-RobotC">Download and Install</a></li>
-<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Updating-Firmware">Updating Firmware</a></li>
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Updating-VEX-Cortex-Firmware">Updating Firmware</a></li>
 </ol>
 
 **Programming in RobotC**
