@@ -7,7 +7,7 @@ _Always calibrate your joystick before you begin any programming!_
 1. Turn on the VEX Joystick
 2. Hold down the channel 6 UP Button on the VEX Joystick
 3. While holding the channel 6 UP Button, hold down the little config button in the middle of your VEX Joystick (you'll 
-   need a paperclip or toothpick to click the small config button)
+   need a paperclip or toothpick to hold the small config button)
 4. Once the joystick lights start flashing, release the channel 6 UP Button and config Button
 5. You only have 10 seconds: Now roll your left and right joystick sticks around and around until the joystick light is 
    full green with no flashes, then hold the Channel 8 UP button for 5 seconds then let go
