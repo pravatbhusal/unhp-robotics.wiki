@@ -12,7 +12,7 @@ _Once you learn basic programming in RobotC, it's time to begin programming your
 1. Open "RobotC.exe"
 2. Click the "File" tab in the top left of RobotC, then click "New" then click "New File"
 3. Once the file is created, you will have a blank file which you can type your RobotC code into
-4. Save the file and name the file whatever you want.
+4. Save the file, name the file whatever you want.
 5. Now start programming!
 
 **Basic programming terms and code:**  
