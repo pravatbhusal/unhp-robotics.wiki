@@ -21,3 +21,5 @@ In your returnable kit, you should have 4 motors and 4 servos.
 - A servo is a machine that runs on positioning from 0 to 360 degrees  
 
 Your job as a programmer is to control the motors and servos based on the design of your robot.
+
+There are 8 channels within your VEX Joystick (they are labelled on the joystick), and each channel might have buttons or a joystick to control. You will use the channels to control the motors and servos within your program.
