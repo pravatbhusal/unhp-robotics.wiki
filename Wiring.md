@@ -7,7 +7,7 @@ Steps to Wiring a Motor:
 3. Place your red motor wire to the red wire alignment of the screwable terminal motor, then place your black motor wire to the black wire alignment of the screwable terminal motor 
 4. Screw the screwable terminal motor till the wires are tightened
 5. Now find a motor module in your returnable kit and connect the motor module to the screwable terminal motor   
-6. Now connect the motor module to the correct port of the motor that you programmed
+6. Now connect the motor module to the programmed port in the VEX Cortex  
 
 **Servo Wiring**  
 There are 4 servos (the servo horns are different based on the kit you received) in the returnable kit. Each servo has a 
@@ -15,4 +15,4 @@ There are 4 servos (the servo horns are different based on the kit you received)
 Steps to Wiring a Servo: 
 1. In your returnable kit search for a servo power adapter cable with red, black, and white wires attached to it  
 2. Connect the servo power adapter cable to your servo  
-3. Now connect the servo power adapter to the correct port of the servo that you programmed  
+3. Now connect the servo power adapter to the programmed port in the VEX Cortex  
