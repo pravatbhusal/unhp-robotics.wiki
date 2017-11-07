@@ -16,3 +16,5 @@ Steps to Wiring a Servo:
 1. In your returnable kit search for a servo power adapter cable with red, black, and white wires attached to it  
 2. Connect the servo power adapter cable to your servo  
 3. Now connect the servo power adapter to the programmed port in the VEX Cortex  
+
+Note: Do not inverse the connection between the motor module and the screwable terminal motor or the connect between the servo power adapter and the servo. If this does happen, then your robot will operate inversely. 
