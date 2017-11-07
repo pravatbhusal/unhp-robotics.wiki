@@ -21,7 +21,7 @@
 
 **Wiring The Robot** 
 <ol type="1" start="8"> 
-<li><a href="">Work in Progress</a></li> 
+<li><a href="https://github.com/Shadowsych/unhp-robotics/wiki/Wiring">Wiring</a></li> 
 </ol>
 
 **Conclusion**  
