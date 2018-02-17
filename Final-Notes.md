@@ -12,5 +12,5 @@ A GitHub "pull request" allows you to update the GitHub repository by adding in 
 **Benefits to College Applications**  
 Robotics is a great activity to help build your college applications, especially for computer science. I highly recommend you to stay in robotics until you graduate. In terms of my college experience, I currently attend The University of Texas at Austin as a computer science major, so if you have any questions about UT Austin then feel free to contact me.
 
-**Passing This GitHub Repository **  
+**Passing This GitHub Repository**  
 I created this repository so that other generations of robotics could study it. As a favor, I hope you can pass this repository onto the other generations and help contribute to it by asking questions on the "Issues" tab or adding any "Pull Requests."
